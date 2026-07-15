@@ -1,0 +1,20 @@
+{
+  "name": "pdf-viewer-sdk-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "PDF Viewer SDK (packages/pdf-viewer) + demo host app (apps/demo-host)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace apps/demo-host",
+    "build": "npm run build --workspace apps/demo-host",
+    "preview": "npm run preview --workspace apps/demo-host",
+    "gen:samples": "node scripts/gen-samples.mjs",
+    "postinstall": "node scripts/gen-samples.mjs"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}

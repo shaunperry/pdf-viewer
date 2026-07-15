@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font: 14px/1.5 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #f7f8fa; color: #1f2733;
+}
+
+/* Host attachment screen */
+.host { max-width: 1200px; margin: 0 auto; padding: 24px; }
+.host-title-row { display: flex; align-items: center; justify-content: space-between; }
+.host-title-row h1 { font-size: 22px; margin: 0; }
+.host-actions { display: flex; gap: 10px; }
+.host-btn {
+  padding: 9px 16px; border-radius: 8px; border: 1px solid #cfd6e0;
+  background: #fff; color: #26456b; font-weight: 600; cursor: pointer;
+}
+.host-btn-primary { background: #2f6db1; border-color: #2f6db1; color: #fff; }
+
+.host-panel {
+  margin-top: 20px; background: #fff; border: 1px solid #e2e5ea;
+  border-radius: 12px; overflow: hidden;
+}
+.host-panel-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 18px; border-bottom: 1px solid #eef0f3;
+}
+.host-folder { font-weight: 700; }
+.host-actions-menu {
+  padding: 7px 14px; border-radius: 8px; border: 1px solid #cfd6e0; background: #f6f8fa; cursor: pointer;
+}
+
+.host-table { width: 100%; border-collapse: collapse; }
+.host-table th {
+  text-align: left; padding: 14px 18px; font-size: 13px; color: #445; border-bottom: 1px solid #eef0f3;
+}
+.host-table td { padding: 14px 18px; border-bottom: 1px solid #f1f3f6; }
+.host-table th.right, .host-table td.right { text-align: right; }
+.host-table tr.is-openable:hover { background: #f7fafd; }
+
+.host-name {
+  display: inline-flex; align-items: center; gap: 10px; background: none; border: none;
+  font: inherit; color: #1f2733; cursor: pointer; padding: 0;
+}
+.host-name:disabled { color: #98a2b3; cursor: default; }
+.host-name:not(:disabled):hover { color: #2f6db1; text-decoration: underline; }
+.host-link { background: none; border: none; color: #2f6db1; font-weight: 600; cursor: pointer; }
+.host-dim { color: #98a2b3; }
+
+/* Viewer overlay hosting the SDK */
+.viewer-overlay {
+  position: fixed; inset: 0; z-index: 50; background: #fff;
+  display: flex; flex-direction: column;
+}

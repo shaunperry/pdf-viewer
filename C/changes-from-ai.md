@@ -25,10 +25,10 @@ rather than accepted as-is — the decisions that shaped the result.
    roadmap. Reason: the brief says "do not overbuild" in a 2–3h window; the four
    required categories done cleanly beats a half-working annotation engine.
 
-4. **Descriptive folder names instead of literal `A/B/C`.**
-   Renamed to `mvp/`, `architecture/`, `ai-log/` for readability, with the A/B/C
-   mapping documented in each README and the root. Reason: clarity — with an
-   explicit note so a reviewer can still follow the brief's structure.
+4. **Folder naming.**
+   Briefly used descriptive folder names for readability, then reverted to the
+   brief's literal `A/` (MVP), `B/` (architecture), `C/` (AI log) so the repo
+   matches the required structure exactly. Reason: follow the brief as written.
 
 ## Corrections to the AI's first output
 

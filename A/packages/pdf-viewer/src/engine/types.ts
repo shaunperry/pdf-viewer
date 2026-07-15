@@ -1,5 +1,5 @@
 // Public engine-layer types. UI and store speak these, never PDF.js/pdf-lib
-// directly — that's what keeps the backend swappable (see architecture/docs/architecture.md).
+// directly — that's what keeps the backend swappable (see B/docs/architecture.md).
 
 export type DocumentSource = File | ArrayBuffer | Uint8Array | string;
 

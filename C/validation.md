@@ -73,10 +73,10 @@ compared the toolbars against the reference stills — close match in both modes
 
 ## Reproduce
 
-The two Playwright scripts used are committed under [`mvp/e2e/`](../mvp/e2e/):
+The two Playwright scripts used are committed under [`A/e2e/`](../A/e2e/):
 
 ```bash
-cd mvp && npm install && npm run dev          # terminal 1: start the app
+cd A && npm install && npm run dev          # terminal 1: start the app
 
 # terminal 2 (needs Playwright + pdf-lib + a local Chrome):
 npm i -D playwright pdf-lib

@@ -1,6 +1,6 @@
 # Architecture & Design — PDF Viewer SDK
 
-This is the **Architecture & Design** deliverable (folder `architecture/`, mapping to the brief's "B") for the PDF Viewer SDK.
+This is the **Architecture & Design** deliverable (folder `B/`) for the PDF Viewer SDK.
 
 ## What we're building
 

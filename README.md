@@ -7,7 +7,7 @@ launched from a document/attachment list. Fully **client-side**, no backend.
 ## Quick start
 
 ```bash
-cd mvp
+cd A
 npm install      # installs deps + generates sample PDFs
 npm run dev      # → http://localhost:5173
 ```
@@ -16,14 +16,13 @@ Click any **PDF** row (e.g. `AUXILIARYWATERLAW (1).pdf`) to open the viewer.
 
 ## Repository layout
 
-Folders use descriptive names; the mapping to the brief's required **A / B / C**
-is noted below.
+The three top-level folders follow the brief's required **A / B / C** structure.
 
 | Folder | Contents | Brief |
 |---|---|---|
-| [`mvp/`](./mvp/) | Working MVP — the SDK (`packages/pdf-viewer`) + demo host (`apps/demo-host`) | **A** |
-| [`architecture/`](./architecture/) | Architecture & design docs (diagram, state, tradeoffs, roadmap) | **B** |
-| [`ai-log/`](./ai-log/) | Plan, "what I changed from AI output", and validation write-up | **C** |
+| [`A/`](./A/) | Working MVP — the SDK (`packages/pdf-viewer`) + demo host (`apps/demo-host`) | **A** |
+| [`B/`](./B/) | Architecture & design docs (diagram, state, tradeoffs, roadmap) | **B** |
+| [`C/`](./C/) | Plan, "what I changed from AI output", and validation write-up | **C** |
 
 ## Features
 
@@ -33,8 +32,8 @@ is noted below.
 - **Edit** — rotate, reorder (drag & drop), import/merge, extract, delete pages.
 - **Export & print** — export edited PDF and save to local (pdf-lib); browser print.
 
-See [`mvp/README.md`](./mvp/README.md) for the SDK API and details, and
-[`architecture/docs/`](./architecture/docs/) for the design.
+See [`A/README.md`](./A/README.md) for the SDK API and details, and
+[`B/docs/`](./B/docs/) for the design.
 
 ## Tech stack
 
@@ -44,7 +43,7 @@ Zustand · npm workspaces.
 ## Notes
 
 - Built with **Claude Code** (the brief's Cursor requirement was waived by
-  agreement); see [`ai-log/`](./ai-log/).
+  agreement); see [`C/`](./C/).
 - Bonus WASM annotations (redaction/text/signatures/bookmarks) are scoped as
   roadmap, not implemented — see
-  [`architecture/docs/tradeoffs-and-roadmap.md`](./architecture/docs/tradeoffs-and-roadmap.md).
+  [`B/docs/tradeoffs-and-roadmap.md`](./B/docs/tradeoffs-and-roadmap.md).

@@ -1,4 +1,4 @@
-# AI Usage Log (folder `ai-log/`, mapping to the brief's "C")
+# AI Usage Log (folder `C/`)
 
 This deliverable documents how AI was used to build the PDF Viewer SDK.
 

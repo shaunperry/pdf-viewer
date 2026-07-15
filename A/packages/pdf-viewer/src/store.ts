@@ -1,5 +1,5 @@
 // Single source of truth for the SDK: document (source bytes + ordered page
-// refs), view state, and edit selection. See architecture/docs/state-management.md.
+// refs), view state, and edit selection. See B/docs/state-management.md.
 import { create } from 'zustand';
 import type { DocumentSource, PageRef } from './engine/types';
 import * as pdfjs from './engine/pdfjsEngine';

@@ -1,7 +1,7 @@
 // Editing/export adapter backed by pdf-lib. Serializes the working document
 // (an ordered list of PageRefs, possibly spanning several source docs) into
 // final PDF bytes. The source docs are never mutated — see the deferred-edits
-// model in architecture/docs/state-management.md.
+// model in B/docs/state-management.md.
 import { PDFDocument, degrees } from 'pdf-lib';
 import type { PageRef } from './types';
 

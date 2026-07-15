@@ -40,7 +40,7 @@ launch the viewer. `npm run build` produces a production build.
 - Print action (renders current document to a hidden iframe → browser print)
 
 Edits are modeled as **deferred operations** on an immutable source and are only
-serialized at export — see [architecture/docs/state-management.md](../architecture/docs/state-management.md).
+serialized at export — see [B/docs/state-management.md](../B/docs/state-management.md).
 
 ## Project structure
 
@@ -87,7 +87,7 @@ Zustand (state) · npm workspaces.
 
 - **Bonus annotations** (redaction, text notes, signatures, bookmarks) are not
   implemented in this timebox — scoped as roadmap in
-  [architecture/docs/tradeoffs-and-roadmap.md](../architecture/docs/tradeoffs-and-roadmap.md).
+  [B/docs/tradeoffs-and-roadmap.md](../B/docs/tradeoffs-and-roadmap.md).
 - Text layer is rendered for unrotated pages (keeps the overlay aligned); a
   rotated page still renders correctly, just without the selectable overlay.
 - Sample PDFs are generated, not real-world scans, so text is synthetic.

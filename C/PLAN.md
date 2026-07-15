@@ -80,11 +80,11 @@ The video is incomplete, so we infer from the three stills:
 
 ## 5. Repo structure (deliverable D)
 
-Folders use descriptive names; the mapping to the brief's required A/B/C is noted inline.
+The three top-level folders follow the brief's required A/B/C structure.
 
 ```
 /                      repo root
-├── mvp/               MVP CODE                         (brief: "A")
+├── A/               MVP CODE                         (brief: "A")
 │   ├── package.json          (npm workspaces root)
 │   ├── README.md             (setup + `npm install && npm run dev`)
 │   ├── packages/
@@ -101,9 +101,9 @@ Folders use descriptive names; the mapping to the brief's required A/B/C is note
 │   │       └── package.json
 │   └── apps/
 │       └── demo-host/         attachment-list host embedding the SDK
-├── architecture/      ARCHITECTURE & DESIGN            (brief: "B")
+├── B/      ARCHITECTURE & DESIGN            (brief: "B")
 │   └── docs/                  diagram · state model · tradeoffs · roadmap
-└── ai-log/            AI USAGE LOG                     (brief: "C")
+└── C/            AI USAGE LOG                     (brief: "C")
     ├── PLAN.md                this plan
     ├── changes-from-ai.md     "what I changed from AI output and why"
     └── validation.md          "how I validated correctness"
@@ -235,7 +235,7 @@ Rendering reads from PDF.js; edits accumulate as ops and are **committed via pdf
 - **Manual E2E per feature** against the acceptance criteria in §6.
 - **Export round-trip:** apply edits → export → reopen the downloaded file → confirm edits persisted.
 - **Cross-file:** test on a small text PDF, a scanned/image PDF, and a large multi-page PDF.
-- Notes captured in `ai-log/validation.md`.
+- Notes captured in `C/validation.md`.
 
 ---
 
@@ -244,4 +244,4 @@ Rendering reads from PDF.js; edits accumulate as ops and are **committed via pdf
 - [ ] **A** — working MVP, `npm install && npm run dev` runs.
 - [ ] **B** — ARCHITECTURE.md: diagram, state model, tradeoffs, 1-more-day roadmap.
 - [ ] **C** — plan (this file), AI-usage log, changes-from-AI, validation notes.
-- [ ] **D** — GitHub repo with the three folders (`mvp/`, `architecture/`, `ai-log/`, mapping to the brief's A/B/C) + README setup instructions.
+- [ ] **D** — GitHub repo with the three folders (`A/`, `B/`, `C/`, mapping to the brief's A/B/C) + README setup instructions.
